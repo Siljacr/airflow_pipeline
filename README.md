@@ -37,7 +37,7 @@ docker exec -it airflow airflow users create \
     --role Admin \
     --email admin@example.com
 
-### 4. Access Airflow UI
+4. Access Airflow UI
 Open http://localhost:8080
  in your browser.
 Login with:
@@ -79,3 +79,4 @@ git commit -m "Initial commit - Airflow stock pipeline project"
 # Push to main branch
 git branch -M main
 git push -u origin main
+
