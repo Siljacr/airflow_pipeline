@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS stock_data (
+    id SERIAL PRIMARY KEY,
+    symbol VARCHAR(10),
+    price NUMERIC,
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
